@@ -27,11 +27,12 @@ RoadSync is a national courier and freight operator with 7,500 vehicles and 200,
 - **DR & Residency:** RTO/RPO defined, Multi-AZ, region `eu-north-1`, SCPs deny other regions, Config rules, CloudTrail audit.
 
 ## 🖼️ Screenshots (Implemented in Console)
-![Subnets](screenshots/01-subnets.png)
-![ALB + ASG](screenshots/02-alb-asg.png)
-![Batch + EventBridge](screenshots/03-batch-eventbridge.png)
-![IAM Roles](screenshots/04-iam-roles.png)
-
+![Subnets](screenshots/01-vpc-subnets.png)
+![Route Tables](screenshots/02-route-tables-endpoints.png)
+![ALB](screenshots/03-alb.png)
+![ASG](screenshots/04-asg.png)
+![Batch](screenshots/05-batch-compute.png)
+![EventBridge](screenshots/06-eventbridge-schedule.png)
 ## 🧠 Design Decisions
 See [`architecture/design-decisions.md`](architecture/design-decisions.md).
 
