@@ -47,4 +47,4 @@ See [`architecture/design-decisions.md`](architecture/design-decisions.md).
 - Add **containers (ECS/EKS)** and **multi-region DR**
 
 ## 👤 Author
-**Mouaadh-Ali** — [LinkedIn]([https://linkedin.com/in/...](https://www.linkedin.com/in/ali-boukermouche-85867030a/)) · [GitHub](https://github.com/Mouaadh001)
+**Mouaadh-Ali** — [LinkedIn](https://www.linkedin.com/in/ali-boukermouche-85867030a/) · [GitHub](https://github.com/Mouaadh001)
