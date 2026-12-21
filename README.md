@@ -11,6 +11,7 @@ RoadSync is a national courier and freight operator with 7,500 vehicles and 200,
 - Survival of a data-center failure (Multi-AZ)
 - Data residency enforcement (personal data stays in one region)
 
+> **Status:** Phases 1–2 (Network + Compute) were implemented manually in the AWS Console. Phases 3–11 are fully designed and documented (ready for Terraform v2).
 
 ## 🏗️ Architecture (High Level)
 - **Network:** VPC (10.0.0.0/16) across 2 AZs, 4 tiers (Public, App, Data, Analytics), 1 IGW, 2 NAT Gateways, S3 Gateway Endpoint, CloudWatch Logs Interface Endpoint, VPC Flow Logs, Site-to-Site VPN (simulated).
