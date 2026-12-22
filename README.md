@@ -1,7 +1,8 @@
 # RoadSync — National Logistics & Fleet Intelligence Platform (AWS Architecture)
 
 **Designed by Ali Boukermouche — CS Student @ ESI-SBA | Cloud Security**
-
+## 🏗️ Architecture
+![RoadSync Architecture](roadsync-architecture.png)
 ## 📌 Overview
 RoadSync is a national courier and freight operator with 7,500 vehicles and 200,000 parcels/day. This project is a **secure, highly available, multi-account AWS architecture** designed to deliver:
 - Real-time vehicle and parcel visibility
